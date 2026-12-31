@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Thoughtfully organised supplier research for ambitious entrepreneurs, growing boutiques and established businesses.">
+  <title>Aelunora | Source smarter. Build bigger.</title>
+  <style>
+    :root {
+      --blush: #F5E8E6;
+      --ivory: #FFF9F2;
+      --champ: #D6BD9B;
+      --brown: #59443F;
+      --muted: #8A7771;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--ivory);
+      color: var(--brown);
+      font: 16px/1.6 Arial, sans-serif;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 7%;
+      background: #fffaf7;
+      border-bottom: 1px solid #eadbd4;
+    }
+
+    .logo {
+      font: 26px Georgia, serif;
+      letter-spacing: .18em;
+    }
+
+    .logo small {
+      display: block;
+      text-align: center;
+      font: 9px Arial, sans-serif;
+      letter-spacing: .15em;
+    }
+
+    nav a {
+      margin-left: 20px;
+      color: var(--brown);
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .hero {
+      padding: 76px 8%;
+      text-align: center;
+      background: linear-gradient(115deg, var(--blush), var(--ivory));
+    }
+
+    .eyebrow {
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: .2em;
+      font-size: 11px;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: Georgia, serif;
+      font-weight: normal;
+    }
+
+    h1 {
+      margin: 15px auto;
+      font-size: clamp(42px, 7vw, 72px);
+      line-height: 1.05;
+    }
+
+    .hero p {
+      max-width: 620px;
+      margin: 18px auto 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 24px;
+      border-radius: 28px;
+      background: var(--brown);
+      color: white;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      background: #3f302c;
+    }
+
+    .wrap {
+      max-width: 1120px;
+      margin: auto;
+      padding: 50px 6%;
+    }
+
+    .head {
+      margin-bottom: 28px;
+      text-align: center;
+    }
+
+    .head h2 {
+      margin: 4px;
+      font-size: 36px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      display: flex;
+      min-height: 260px;
+      flex-direction: column;
+      padding: 22px;
+      border: 1px solid #eadbd4;
+      border-radius: 16px;
+      background: white;
+    }
+
+    .symbol {
+      color: #b18d70;
+      font-size: 28px;
+    }
+
+    .card h3 {
+      margin: 12px 0 5px;
+      font-size: 23px;
+    }
+
+    .card p {
+      flex: 1;
+      color: #77635d;
+      font-size: 13px;
+    }
+
+    .price {
+      margin: 8px 0 14px;
+      font-size: 20px;
+    }
+
+    .card a {
+      padding: 10px;
+      border: 1px solid var(--champ);
+      border-radius: 22px;
+      color: var(--brown);
+      text-align: center;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    .card a:hover,
+    .card a:focus-visible {
+      background: var(--blush);
+    }
+
+    .note,
+    .payment {
+      margin-top: 28px;
+      padding: 24px;
+      border-radius: 16px;
+      background: var(--blush);
+    }
+
+    .three {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      text-align: center;
+    }
+
+    .payment {
+      max-width: 720px;
+      margin: 20px auto;
+      text-align: center;
+    }
+
+    .paynumber {
+      margin: 8px;
+      font: bold 28px Georgia, serif;
+    }
+
+    footer {
+      padding: 36px 7%;
+      background: var(--brown);
+      color: var(--ivory);
+      text-align: center;
+      font-size: 12px;
+    }
+
+    @media (max-width: 650px) {
+      nav {
+        display: none;
+      }
+
+      .hero {
+        padding: 55px 7%;
+      }
+
+      .wrap {
+        padding: 38px 6%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">AELUNORA<small>SUPPLIER DIRECTORIES</small></div>
+    <nav aria-label="Main navigation">
+      <a href="#shop">Shop</a>
+      <a href="#how">How it works</a>
+      <a href="#payment">Payment</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">Supplier directories &amp; business resources</div>
+      <h1>Source smarter.<br>Build bigger.</h1>
+      <p>Thoughtfully organised supplier research for ambitious entrepreneurs, growing boutiques and established businesses in South Africa and around the world.</p>
+      <a class="btn" href="#shop">Explore the directories</a>
+    </section>
+
+    <section class="wrap" id="shop">
+      <div class="head">
+        <div class="eyebrow">The Aelunora collection</div>
+        <h2>Find your sourcing starting point</h2>
+        <p>Each collection includes a PDF directory and a searchable spreadsheet.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="symbol" aria-hidden="true">✧</div>
+          <h3>Clothing Suppliers</h3>
+          <p>Clothing sourcing for boutiques and fashion businesses.</p>
+          <strong class="price">R350</strong>
+          <a href="https://wa.me/27655980082?text=Hello%20Aelunora%21%20I%20would%20like%20the%20Clothing%20Suppliers%20directory.%20Please%20confirm%20the%20exact%20price%20and%20PayShap%20payment%20instructions." target="_blank" rel="noopener">Order on WhatsApp</a>
+        </article>
+        <article class="card">
+          <div class="symbol" aria-hidden="true">✧</div>
+          <h3>Sneaker Suppliers</h3>
+          <p>Sneaker sourcing for resellers and footwear stores.</p>
+          <strong class="price">R650</strong>
+          <a href="https://wa.me/27655980082?text=Hello%20Aelunora%21%20I%20would%20like%20the%20Sneaker%20Suppliers%20directory.%20Please%20confirm%20the%20exact%20price%20and%20PayShap%20payment%20instructions." target="_blank" rel="noopener">Order on WhatsApp</a>
+        </article>
+        <article class="card">
+          <div class="symbol" aria-hidden="true">♡</div>
+          <h3>Wig Suppliers</h3>
+          <p>Wig supplier research for hair and beauty businesses.</p>
+          <strong class="price">R500–R750</strong>
+          <a href="https://wa.me/27655980082?text=Hello%20Aelunora%21%20I%20would%20like%20the%20Wig%20Suppliers%20directory.%20Please%20confirm%20the%20exact%20price%20and%20PayShap%20payment%20instructions." target="_blank" rel="noopener">Ask for exact price</a>
+        </article>
+        <article class="card">
+          <div class="symbol" aria-hidden="true">□</div>
+          <h3>Packaging Suppliers</h3>
+          <p>Boxes, labels, mailers, bottles, bags and branded packaging.</p>
+          <strong class="price">R150–R350</strong>
+          <a href="https://wa.me/27655980082?text=Hello%20Aelunora%21%20I%20would%20like%20the%20Packaging%20Suppliers%20directory.%20Please%20confirm%20the%20exact%20price%20and%20PayShap%20payment%20instructions." target="_blank" rel="noopener">Ask for exact price</a>
+        </article>
+        <article class="card">
+          <div class="symbol" aria-hidden="true">◇</div>
+          <h3>Jewellery Suppliers</h3>
+          <p>Fashion jewellery, accessories and jewellery components.</p>
+          <strong class="price">R270</strong>
+          <a href="https://wa.me/27655980082?text=Hello%20Aelunora%21%20I%20would%20like%20the%20Jewellery%20Suppliers%20directory.%20Please%20confirm%20the%20exact%20price%20and%20PayShap%20payment%20instructions." target="_blank" rel="noopener">Order on WhatsApp</a>
+        </article>
+        <article class="card">
+          <div class="symbol" aria-hidden="true">⌂</div>
+          <h3>Home &amp; Lifestyle</h3>
+          <p>Homeware, decor, kitchenware and lifestyle sourcing.</p>
+          <strong class="price">R400</strong>
+          <a href="https://wa.me/27655980082?text=Hello%20Aelunora%21%20I%20would%20like%20the%20Home%20%26%20Lifestyle%20directory.%20Please%20confirm%20the%20exact%20price%20and%20PayShap%20payment%20instructions." target="_blank" rel="noopener">Order on WhatsApp</a>
+        </article>
+      </div>
+      <div class="note"><b>What is included?</b><br>One PDF directory, one spreadsheet version, supplier research notes, available public business contact channels and verification dates. Supplier prices, stock, shipping and terms can change and should always be confirmed directly.</div>
+    </section>
+
+    <section class="wrap" id="how">
+      <div class="head">
+        <div class="eyebrow">Simple, considered, useful</div>
+        <h2>How Aelunora works</h2>
+      </div>
+      <div class="three">
+        <div><h3>01. Choose</h3><p>Choose a directory and message Aelunora using its order button.</p></div>
+        <div><h3>02. Pay</h3><p>Wait for the exact total and payment instructions. Check the recipient name in your banking app before approving.</p></div>
+        <div><h3>03. Receive</h3><p>Send your order details. Your files are delivered after payment is confirmed in the receiving account.</p></div>
+      </div>
+    </section>
+
+    <section class="wrap" id="payment">
+      <div class="head">
+        <div class="eyebrow">Convenient local payment</div>
+        <h2>Pay with PayShap</h2>
+        <p>Aelunora accepts PayShap payments through an ABSA-linked ShapID.</p>
+      </div>
+      <div class="payment">
+        <div class="eyebrow">PayShap number / ShapID</div>
+        <div class="paynumber">065 598 0082</div>
+        <p>Confirm your order and exact total with Aelunora before paying. Check that the recipient name shown by your bank is correct before approving.</p>
+        <p><b>After payment:</b> message Aelunora with your order details. Files are sent only after payment reflects in the receiving account.</p>
+        <a class="btn" href="https://wa.me/27655980082?text=Hello%20Aelunora%21%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">Chat with Aelunora on WhatsApp</a>
+        <p><small>Never share your banking PIN, password or OTP.</small></p>
+      </div>
+    </section>
+
+    <section class="wrap" id="about">
+      <div class="head">
+        <div class="eyebrow">Our purpose</div>
+        <h2>Where ambition meets opportunity</h2>
+        <p>Aelunora organises supplier research to make sourcing easier to navigate. We aim for transparent research, clear verification labels and practical resources that help entrepreneurs make informed decisions.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logo">AELUNORA</div>
+    <p>Source smarter. Build bigger.</p>
+    <p>Supplier information is provided for research purposes. Aelunora does not guarantee supplier quality, stock, pricing, delivery or commercial outcomes.</p>
+    <p>© Aelunora • Add registered business details and policies before launch.</p>
+  </footer>
+</body>
+</html>
